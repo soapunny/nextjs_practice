@@ -1,5 +1,6 @@
 // src/app/practice/counter/page.tsx
 "use client";
+import Link from "next/link";
 /*
 "use client";
 서버 컴포넌트인 Next.js의 컴포넌트를 클라이언트 컴포넌트로 바꿔줌
@@ -35,9 +36,9 @@ export default function CounterPage() {
           +1
         </button>
       </div>
-      <a href="/" className="underline">
+      <Link href="/" className="underline">
         홈으로 가기
-      </a>
+      </Link>
     </main>
   );
 }

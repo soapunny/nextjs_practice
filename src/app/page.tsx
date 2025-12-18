@@ -1,5 +1,7 @@
 // src/app/page.tsx
 
+import Link from "next/link";
+
 export default function HomePage() {
   // 함수하나가 페이지
   return (
@@ -11,9 +13,9 @@ export default function HomePage() {
         <a href="/about" className="underline">
           /about 페이지
         </a>
-        <a href="/practice/counter" className="underline">
+        <Link href="/practice/counter" className="underline">
           /practice/counter 페이지
-        </a>
+        </Link>
       </div>
     </main>
   );
